@@ -47,6 +47,8 @@ styled-components<br>
 </div>
 </details>
 
+[Go to Repository](https://github.com/Dream-Kakao/MusicQ-Client.git)
+
 ### 👉 Back-End
 
 <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=SpringBoot&logoColor=white">
@@ -70,6 +72,8 @@ jjwt<br>
 </div>
 </details>
 
+[Go to Repository](https://github.com/Dream-Kakao/MusicQ-Service.git)
+
 <details>
 <summary>Domain단 라이브러리📚</summary>
 <div markdown="1">
@@ -85,6 +89,8 @@ querydsl<br>
 
 </div>
 </details>
+
+[Go to Repository](https://github.com/Dream-Kakao/MusicQ-Domain.git)
 
 ### 👉 CI/CD
 
